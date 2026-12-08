@@ -72,7 +72,7 @@ Arcadia is a clean-energy access and energy-intelligence company that operates A
 
 Everything profiled for Arcadia is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/arcadia-power/](https://apis.io/providers/arcadia-power/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (22)
 
 - [Arcadia Connect API](https://apis.io/apis/arcadia-power/arcadia-connect-api/) — Arcadia Connect is a hosted credential-collection web experience that handles utility account onboarding — credential capture, MFA flows, one-time…
 - [Arcadia Signal API](https://apis.io/apis/arcadia-power/arcadia-signal-api/) — Arcadia Signal provides utility tariff and energy rate data and calculations for use in cost-benefit analyses, bill audits, project forecasting, and…
@@ -83,22 +83,35 @@ Everything profiled for Arcadia is published on APIs.io rather than in this repo
 - [Arcadia Files API](https://apis.io/apis/arcadia-power/arcadia-power-files-api/) — Source documents (PDFs, etc.) for statements and other artifacts.
 - [Arcadia Intervals API](https://apis.io/apis/arcadia-power/arcadia-power-intervals-api/) — Time-series consumption data, typically 15-minute resolution.
 - [Arcadia Meters API](https://apis.io/apis/arcadia-power/arcadia-power-meters-api/) — Individual measurement devices associated with accounts and sites.
-- [Arcadia Organizations API](https://apis.io/apis/arcadia-power/arcadia-power-organizations-api/) — Top-level organization resource.
 - [Arcadia Providers API](https://apis.io/apis/arcadia-power/arcadia-power-providers-api/) — Utility providers supported by the platform.
 - [Arcadia Sites API](https://apis.io/apis/arcadia-power/arcadia-power-sites-api/) — Physical service locations grouping meters and accounts.
 - [Arcadia Statements API](https://apis.io/apis/arcadia-power/arcadia-power-statements-api/) — Utility bills / statements pulled from the provider.
 - [Arcadia Webhooks API](https://apis.io/apis/arcadia-power/arcadia-power-webhooks-api/) — Asynchronous events for statement, meter, and credential lifecycle.
-- [Arcadia O Auth API](https://apis.io/apis/arcadia-power/arcadia-power-oauth-api/) — Access token issuance.
+- [Arcadia API Keys API](https://apis.io/apis/arcadia-power/arcadia-power-api-keys-api/) — The API Keys API from Arcadia — 3 operation(s) for api keys.
+- [Arcadia Authentication API](https://apis.io/apis/arcadia-power/arcadia-power-authentication-api/) — The Authentication API from Arcadia — 1 operation(s) for authentication.
+- [Arcadia Business Units API](https://apis.io/apis/arcadia-power/arcadia-power-business-units-api/) — The Business Units API from Arcadia — 4 operation(s) for business units.
+- [Arcadia Custom Data API](https://apis.io/apis/arcadia-power/arcadia-power-custom-data-api/) — The Custom Data API from Arcadia — 2 operation(s) for custom data.
+- [Arcadia Deletion API](https://apis.io/apis/arcadia-power/arcadia-power-deletion-api/) — The Deletion API from Arcadia — 6 operation(s) for deletion.
+- [Arcadia Discovered Statements API](https://apis.io/apis/arcadia-power/arcadia-power-discovered-statements-api/) — The Discovered Statements API from Arcadia — 5 operation(s) for discovered statements.
+- [Arcadia Downloads API](https://apis.io/apis/arcadia-power/arcadia-power-downloads-api/) — The Downloads API from Arcadia — 3 operation(s) for downloads.
+- [Arcadia Expected Accounts API](https://apis.io/apis/arcadia-power/arcadia-power-expected-accounts-api/) — The Expected Accounts API from Arcadia — 1 operation(s) for expected accounts.
+- [Arcadia Sandbox Statements API](https://apis.io/apis/arcadia-power/arcadia-power-sandbox-statements-api/) — The Sandbox Statements API from Arcadia — 1 operation(s) for sandbox statements.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Arcadia Power Webhooks](https://apis.io/asyncapis/arcadia-power/arcadia-power-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Arcadia Power Agentic Access](https://apis.io/agentic-access/arcadia-power/arcadia-power-agentic-access/)
+- [Arcadia Agentic Access](https://apis.io/agentic-access/arcadia-power/arcadia-power-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -142,38 +155,45 @@ Postman and Open Collection request collections.
 - [Arcadia Plug Accounts Statements API](https://apis.io/collections/arcadia-power/postman-arcadia-power-statements-api/)
 - [Arcadia Plug Accounts Webhooks API](https://apis.io/collections/arcadia-power/postman-arcadia-power-webhooks-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Arcadia — jsonschema rules](https://apis.io/rules/arcadia-power/arcadia-power-jsonschema-spectral-rules/)
+- [Arcadia API Rules](https://apis.io/rules/arcadia-power/arcadia-power-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Arcadia Power Authentication](https://apis.io/security/arcadia-power/arcadia-power-authentication/)
-- [Arcadia Power Domain Security](https://apis.io/security/arcadia-power/arcadia-power-domain-security/)
-- [Arcadia Power Trust Center](https://apis.io/security/arcadia-power/arcadia-power-trust-center/)
-- [Arcadia Power Vulnerability Disclosure](https://apis.io/security/arcadia-power/arcadia-power-vulnerability-disclosure/)
+- [Arcadia Authentication](https://apis.io/security/arcadia-power/arcadia-power-authentication/)
+- [Arcadia Domain Security](https://apis.io/security/arcadia-power/arcadia-power-domain-security/)
+- [Arcadia Trust Center](https://apis.io/security/arcadia-power/arcadia-power-trust-center/)
+- [Arcadia Vulnerability Disclosure](https://apis.io/security/arcadia-power/arcadia-power-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Arcadia Scopes](https://apis.io/scopes/arcadia-power/arcadia-power-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Arcadia Power Plans Pricing](https://apis.io/plans/arcadia-power/arcadia-power-plans-pricing/)
+- [Arcadia Plans Pricing](https://apis.io/plans/arcadia-power/arcadia-power-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Arcadia Power Rate Limits](https://apis.io/rate-limits/arcadia-power/arcadia-power-rate-limits/)
+- [Arcadia Rate Limits](https://apis.io/rate-limits/arcadia-power/arcadia-power-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Arcadia Power Finops](https://apis.io/finops/arcadia-power/arcadia-power-finops/)
+- [Arcadia Finops](https://apis.io/finops/arcadia-power/arcadia-power-finops/)
 
 ## Where to find this API
 
@@ -184,24 +204,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.arcadia.com/docs/api-quick-start-guide)
 - [Changelog](https://docs.arcadia.com/changelog)
 - [Blog](https://www.arcadia.com/blog)
-- [Terms of service](https://www.arcadia.com/terms-of-service)
-- [Privacy policy](https://www.arcadia.com/privacy-policy)
+- [Security](https://www.arcadia.com/security)
+- [Compliance](https://www.arcadia.com/security)
 - [GitHub](https://github.com/arcadiapower)
 
 ## API Evangelist rating
 
-**Kin Score 40.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.0 |
-| Contract quality | 56.0 |
+| Discoverability | 58.9 |
+| Contract quality | 69.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 36.8 |
-| Developer ergonomics | 40.5 |
-| Access clarity | 28.9 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 46.4 |
+| Access clarity | 27.7 |
 
-**Agent readiness 28.1** — agent-aware
+**Agent readiness 32.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -212,7 +232,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -226,6 +246,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 23.0** — Energy & Utilities
 
